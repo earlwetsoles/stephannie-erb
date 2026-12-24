@@ -1,1 +1,29 @@
-[]
+
+[
+  {
+    "name": "Divine Hammer",
+    "url": "MOMaudio/Divine Hammer.mp3",
+    "artwork": ""
+  },
+  {
+    "name": "Do You Love Me Now",
+    "url": "MOMaudio/Do You Love Me Now.mp3",
+    "artwork": ""
+  },
+  {
+    "name": "Invisible Man",
+    "url": "MOMaudio/Invisible Man.mp3",
+    "artwork": ""
+  },
+  {
+    "name": "No Aloha",
+    "url": "MOMaudio/No Aloha.mp3",
+    "artwork": ""
+  },
+  {
+    "name": "Zombie",
+    "url": "MOMaudio/Zombie.mp3",
+    "artwork": ""
+  }
+]
+
