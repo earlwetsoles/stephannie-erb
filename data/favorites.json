@@ -1,1 +1,57 @@
-{"albums":[{"title":"Album 01","artist":"[Artist]","image":""},{"title":"Album 02","artist":"[Artist]","image":""},{"title":"Album 03","artist":"[Artist]","image":""},{"title":"Album 04","artist":"[Artist]","image":""},{"title":"Album 05","artist":"[Artist]","image":""}],"movies":[{"title":"Movie 01","year":"[Year]","image":""},{"title":"Movie 02","year":"[Year]","image":""},{"title":"Movie 03","year":"[Year]","image":""},{"title":"Movie 04","year":"[Year]","image":""},{"title":"Movie 05","year":"[Year]","image":""}]}
+
+{
+  "albums": [
+    {
+      "title": "Last Splash",
+      "artist": "The Breeders",
+      "image": ""
+    },
+    {
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "artist": "The Beatles",
+      "image": ""
+    },
+    {
+      "title": "Déjà Vu",
+      "artist": "Crosby, Stills, Nash & Young",
+      "image": ""
+    },
+    {
+      "title": "Siamese Dream",
+      "artist": "The Smashing Pumpkins",
+      "image": ""
+    },
+    {
+      "title": "The Point!",
+      "artist": "Harry Nilsson",
+      "image": ""
+    }
+  ],
+  "movies": [
+    {
+      "title": "Almost Famous",
+      "year": "2000",
+      "image": ""
+    },
+    {
+      "title": "Pee-wee's Big Adventure",
+      "year": "1985",
+      "image": ""
+    },
+    {
+      "title": "Titanic",
+      "year": "1997",
+      "image": ""
+    },
+    {
+      "title": "Dazed and Confused",
+      "year": "1993",
+      "image": ""
+    },
+    {
+      "title": "Raising Arizona",
+      "year": "1987",
+      "image": ""
+    }
+  ]
+}
